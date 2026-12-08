@@ -2,7 +2,7 @@
 # 골든타워 사이트 데이터 — 업소 추가/수정은 이 파일만 고치면 됩니다.
 
 SITE = {
-    "domain": "https://magokgolentower.co.kr",
+    "domain": "https://magokgoldentower.co.kr",
     "name": "골든타워 노래방 가이드",
     "phone": "010-2823-1185",
     "phone_intl": "+82-10-2823-1185",

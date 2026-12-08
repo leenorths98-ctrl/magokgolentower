@@ -78,7 +78,7 @@ def footer():
 <div><h4>하이퍼블릭</h4><ul>{hy}</ul></div>
 <div><h4>셔츠룸·젠더바</h4><ul>{sh}</ul></div>
 </div>
-<p class="copy">본 사이트는 골든타워 입점 업소를 소개하고 예약 상담을 연결하는 안내 사이트입니다. 010-2823-1185는 통합 예약 상담 번호이며, 업소별 운영 여부·가격은 상담 시 안내합니다. 만 19세 미만은 이용할 수 없습니다. 음주 후 운전은 절대 하지 마세요.<br>© 2026 {SITE['name']} · magokgolentower.co.kr</p>
+<p class="copy">본 사이트는 골든타워 입점 업소를 소개하고 예약 상담을 연결하는 안내 사이트입니다. 010-2823-1185는 통합 예약 상담 번호이며, 업소별 운영 여부·가격은 상담 시 안내합니다. 만 19세 미만은 이용할 수 없습니다. 음주 후 운전은 절대 하지 마세요.<br>© 2026 {SITE['name']} · magokgoldentower.co.kr</p>
 </div></footer>
 <a class="fcall" href="tel:{TEL}">📞 예약 상담 {SITE['phone']}</a>
 """
@@ -382,16 +382,16 @@ def build_misc():
     open(os.path.join(OUT, "404.html"), "w", encoding="utf-8").write(nf)
     open(os.path.join(OUT, "README.md"), "w", encoding="utf-8").write(README)
 
-README = """# magokgolentower.co.kr — 골든타워 노래방 가이드
+README = """# magokgoldentower.co.kr — 골든타워 노래방 가이드
 
 정적 HTML 사이트입니다. 빌드 과정 없이 이 폴더를 그대로 GitHub에 올리고 Vercel에 연결하면 됩니다.
 
 ## 배포
 1. GitHub에서 새 저장소를 만들고 이 폴더의 파일을 모두 올립니다.
 2. Vercel → Add New → Project → 저장소 선택 → Framework Preset은 **Other**, Build Command는 비워 둔 채 Deploy.
-3. Vercel → Settings → Domains에 `magokgolentower.co.kr`과 `www.magokgolentower.co.kr`을 추가합니다.
+3. Vercel → Settings → Domains에 `magokgoldentower.co.kr`과 `www.magokgoldentower.co.kr`을 추가합니다.
    도메인 업체 DNS에 Vercel이 안내하는 A 레코드(루트)와 CNAME(www)을 넣습니다.
-4. Google Search Console에 도메인 속성을 등록하고 `https://magokgolentower.co.kr/sitemap.xml`을 제출합니다.
+4. Google Search Console에 도메인 속성을 등록하고 `https://magokgoldentower.co.kr/sitemap.xml`을 제출합니다.
 
 ## 구조
 - `/` 메인 (골든타워 노래방 전체)

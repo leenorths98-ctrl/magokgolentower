@@ -1,13 +1,13 @@
-# magokgolentower.co.kr — 골든타워 노래방 가이드
+# magokgoldentower.co.kr — 골든타워 노래방 가이드
 
 정적 HTML 사이트입니다. 빌드 과정 없이 이 폴더를 그대로 GitHub에 올리고 Vercel에 연결하면 됩니다.
 
 ## 배포
 1. GitHub에서 새 저장소를 만들고 이 폴더의 파일을 모두 올립니다.
 2. Vercel → Add New → Project → 저장소 선택 → Framework Preset은 **Other**, Build Command는 비워 둔 채 Deploy.
-3. Vercel → Settings → Domains에 `magokgolentower.co.kr`과 `www.magokgolentower.co.kr`을 추가합니다.
+3. Vercel → Settings → Domains에 `magokgoldentower.co.kr`과 `www.magokgoldentower.co.kr`을 추가합니다.
    도메인 업체 DNS에 Vercel이 안내하는 A 레코드(루트)와 CNAME(www)을 넣습니다.
-4. Google Search Console에 도메인 속성을 등록하고 `https://magokgolentower.co.kr/sitemap.xml`을 제출합니다.
+4. Google Search Console에 도메인 속성을 등록하고 `https://magokgoldentower.co.kr/sitemap.xml`을 제출합니다.
 
 ## 구조
 - `/` 메인 (골든타워 노래방 전체)
