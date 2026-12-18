@@ -47,6 +47,10 @@ def head(title, desc, path, img, graph, kw):
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<script>
+  window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 {jsonld(graph)}
 </head>
 <body>
@@ -297,7 +301,8 @@ def build_store(s):
          "dateModified": SITE["updated"], "primaryImageOfPage": SITE["img_room1"]},
         bc_ld(crumbs), biz_ld(s), faq_ld(s["faq"], path),
     ]
-    intro = "".join(f"<p{' class=\"lead\"' if i == 0 else ''}>{p}</p>" for i, p in enumerate(s["intro"]))
+    lead_class = ' class="lead"'
+    intro = "".join(f"<p{lead_class if i == 0 else ''}>{p}</p>" for i, p in enumerate(s["intro"]))
     fit = "".join(f"<li>{x}</li>" for x in s["fit"])
     steps = "".join(f"<li>{x}</li>" for x in c["steps"])
     same = [x for x in STORES if x["cat"] == s["cat"] and x is not s]
