@@ -14,6 +14,3 @@
 - `/hyper-public`, `/shirtroom`, `/gender-bar` 종목 페이지
 - `/store/<slug>` 업소 상세 10개
 - `vercel.json`: `.html` 없는 주소(cleanUrls)
-
-## 수정 방법
-`_src/data.py`(업소·문구)나 `_src/style.css`를 고친 뒤, `_src` 폴더 내용을 한 폴더에 모아 `python3 build.py`를 실행하고 생성된 `site/` 내용을 저장소 루트에 덮어쓰면 됩니다.
